@@ -1,0 +1,121 @@
+/* -------------------------------
+   TAILWIND BASE + COMPONENTS
+------------------------------- */
+
+@import "tailwindcss";
+/* -------------------------------
+   CUSTOM GLOBAL STYLES
+------------------------------- */
+html, body {
+  @apply bg-gray-900 text-gray-200 font-sans scroll-smooth;
+  height: 100%;
+}
+
+a {
+  @apply no-underline text-inherit;
+}
+
+button {
+  @apply cursor-pointer font-sans border-none bg-transparent;
+}
+
+/* -------------------------------
+   CONTAINERS
+------------------------------- */
+.container {
+  @apply max-w-6xl mx-auto px-4;
+}
+
+/* -------------------------------
+   HEADINGS & TEXT
+------------------------------- */
+h1, h2, h3, h4, h5, h6 {
+  @apply text-white font-semibold;
+}
+
+p {
+  @apply text-gray-400 leading-relaxed;
+}
+
+/* -------------------------------
+   BUTTONS
+------------------------------- */
+button.primary {
+  @apply bg-purple-500 text-gray-900 px-6 py-2 rounded-lg font-semibold transition-colors duration-300;
+}
+
+button.primary:hover {
+  @apply bg-purple-600;
+}
+
+button.secondary {
+  @apply bg-gray-700 text-gray-200 px-6 py-2 rounded-lg font-medium transition-colors duration-300;
+}
+
+button.secondary:hover {
+  @apply bg-gray-600;
+}
+
+/* -------------------------------
+   INPUTS / TEXTAREAS
+------------------------------- */
+input, textarea, select {
+  @apply w-full px-3 py-2 rounded-lg border border-gray-700 bg-gray-800 text-gray-200 text-base focus:outline-none focus:border-purple-500;
+}
+
+/* -------------------------------
+   CARDS / BOXES
+------------------------------- */
+.card {
+  @apply bg-gray-800 rounded-2xl p-4 shadow-lg transition-transform duration-200;
+}
+
+.card:hover {
+  @apply -translate-y-1;
+}
+
+/* -------------------------------
+   TABLES
+------------------------------- */
+table {
+  @apply w-full border-collapse text-gray-200;
+}
+
+th, td {
+  @apply px-4 py-2 border-b border-gray-700 text-left;
+}
+
+th {
+  @apply bg-gray-900;
+}
+
+/* -------------------------------
+   LINKS & INTERACTIVE ELEMENTS
+------------------------------- */
+a.button-link {
+  @apply inline-block bg-teal-400 text-gray-900 px-4 py-2 rounded-lg transition-colors duration-300;
+}
+
+a.button-link:hover {
+  @apply bg-teal-500;
+}
+
+/* -------------------------------
+   TOAST / NOTIFICATIONS
+------------------------------- */
+.toast {
+  @apply bg-gray-800 text-white px-4 py-2 rounded-lg shadow-md mb-4;
+}
+
+/* -------------------------------
+   RESPONSIVE
+------------------------------- */
+@media (max-width: 768px) {
+  .container {
+    @apply px-2;
+  }
+
+  button.primary, button.secondary {
+    @apply w-full py-3;
+  }
+}
